@@ -1,0 +1,7 @@
+pandas
+numpy
+requests
+PyYAML
+plotly
+scikit-learn
+jupyter
