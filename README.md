@@ -85,5 +85,7 @@ Future research could expand the dataset to include trips originating from every
 
 ## Repository Contents
 
-- `wmata_time_analysis.ipynb` — Jupyter Notebook containing the data collection, exploratory visualizations, and regression analysis.
+wmata_time_analysis.ipynb – Jupyter Notebook containing the analysis and code.
+wmata_time_analysis.html – Interactive HTML version of the notebook.
+requirements.txt – Required Python packages.
 
