@@ -1,5 +1,3 @@
-# wmata_time_analysis
-
 # DC Metro Travel Time Analysis
 
 ## Project Overview
