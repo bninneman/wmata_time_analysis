@@ -1,5 +1,9 @@
 # DC Metro Travel Time Analysis
 
+## Interactive Notebook
+
+[View the Interactive DC Metro Analysis](https://bninneman.github.io/wmata_time_analysis/wmata_time_analysis.html)
+
 ## Project Overview
 
 This project examines travel times, distances, and peak fares for trips originating from Ronald Reagan Washington National Airport (DCA) across the Washington Metropolitan Area Transit Authority (WMATA) Metrorail system. The goal is to investigate the factors associated with Metro travel times and evaluate how useful different trip and station characteristics are for predicting the time required to reach destinations throughout the DC metropolitan area.
